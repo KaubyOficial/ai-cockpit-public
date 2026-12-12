@@ -1,0 +1,154 @@
+{
+ "anthropic": {
+  "model": "claude-sonnet-5-5",
+  "text": "quatro",
+  "usage": {
+   "input_tokens": 120,
+   "output_tokens": 30
+  }
+ },
+ "api": {
+  "model": "gpt-5.6-luna",
+  "text": "quatro",
+  "usage": {
+   "input_tokens": 40,
+   "output_tokens": 10
+  }
+ },
+ "events": [
+  [
+   "anthropic",
+   "claude-sonnet-5-5",
+   "ok",
+   "eb201cc7da2522afd0fa"
+  ],
+  [
+   "api",
+   "gpt-5.6-luna",
+   "ok",
+   "eb201cc7da2522afd0fa"
+  ],
+  [
+   "gemini",
+   "gemini-3.6-flash",
+   "ok",
+   "eb201cc7da2522afd0fa"
+  ]
+ ],
+ "gemini": {
+  "model": "gemini-3.6-flash",
+  "text": "quatro",
+  "usage": {
+   "input_tokens": 12,
+   "output_tokens": 3
+  }
+ },
+ "ledger": [
+  [
+   "anthropic",
+   "claude-sonnet-5-5",
+   150,
+   150,
+   120,
+   30
+  ],
+  [
+   "group1",
+   "gpt-5.6-luna",
+   16424,
+   50,
+   40,
+   10
+  ],
+  [
+   "gemini",
+   "gemini-3.6-flash",
+   8250,
+   15,
+   12,
+   3
+  ]
+ ],
+ "wire": [
+  [
+   "https://api.anthropic.com/v1/messages",
+   "{\"model\": \"claude-sonnet-5-5\", \"max_tokens\": 32000, \"messages\": [{\"role\": \"user\", \"content\": \"Oi\"}, {\"role\": \"assistant\", \"content\": \"Ol\\u00e1!\"}, {\"role\": \"user\", \"content\": \"Quanto \\u00e9 2+2?\"}], \"system\": \"SYS\", \"fallbacks\": \"default\"}",
+   [
+    [
+     "Anthropic-beta",
+     "server-side-fallback-2026-07-01"
+    ],
+    [
+     "Anthropic-version",
+     "2023-06-01"
+    ],
+    [
+     "Content-type",
+     "application/json"
+    ],
+    [
+     "User-agent",
+     "ai-fallback/1.0 (+ai-cockpit)"
+    ],
+    [
+     "X-api-key",
+     "sk-ant-x"
+    ]
+   ]
+  ],
+  [
+   "https://api.openai.com/v1/responses/input_tokens",
+   "{\"model\": \"gpt-5.6-luna\", \"input\": [{\"role\": \"user\", \"content\": [{\"type\": \"input_text\", \"text\": \"Oi\"}]}, {\"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"Ol\\u00e1!\"}]}, {\"role\": \"user\", \"content\": [{\"type\": \"input_text\", \"text\": \"Quanto \\u00e9 2+2?\"}]}], \"instructions\": \"SYS\"}",
+   [
+    [
+     "Authorization",
+     "Bearer sk-test"
+    ],
+    [
+     "Content-type",
+     "application/json"
+    ],
+    [
+     "User-agent",
+     "ai-fallback/1.0 (+ai-cockpit)"
+    ]
+   ]
+  ],
+  [
+   "https://api.openai.com/v1/responses",
+   "{\"model\": \"gpt-5.6-luna\", \"store\": false, \"max_output_tokens\": 16384, \"input\": [{\"role\": \"user\", \"content\": [{\"type\": \"input_text\", \"text\": \"Oi\"}]}, {\"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"Ol\\u00e1!\"}]}, {\"role\": \"user\", \"content\": [{\"type\": \"input_text\", \"text\": \"Quanto \\u00e9 2+2?\"}]}], \"instructions\": \"SYS\"}",
+   [
+    [
+     "Authorization",
+     "Bearer sk-test"
+    ],
+    [
+     "Content-type",
+     "application/json"
+    ],
+    [
+     "User-agent",
+     "ai-fallback/1.0 (+ai-cockpit)"
+    ]
+   ]
+  ],
+  [
+   "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+   "{\"model\": \"gemini-3.6-flash\", \"messages\": [{\"role\": \"system\", \"content\": \"SYS\"}, {\"role\": \"user\", \"content\": \"Oi\"}, {\"role\": \"assistant\", \"content\": \"Ol\\u00e1!\"}, {\"role\": \"user\", \"content\": \"Quanto \\u00e9 2+2?\"}], \"max_tokens\": 8192}",
+   [
+    [
+     "Authorization",
+     "Bearer k"
+    ],
+    [
+     "Content-type",
+     "application/json"
+    ],
+    [
+     "User-agent",
+     "ai-fallback/1.0 (+ai-cockpit)"
+    ]
+   ]
+  ]
+ ]
+}

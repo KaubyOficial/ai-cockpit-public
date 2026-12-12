@@ -1,0 +1,173 @@
+{
+  "claude_code": {
+    "simples": {
+      "model": "claude-haiku-5-5",
+      "effort": null,
+      "label": "Haiku 5.5"
+    },
+    "dia": {
+      "model": "claude-sonnet-5-5",
+      "effort": null,
+      "label": "Sonnet 5.5"
+    },
+    "parrudo": {
+      "model": "claude-opus-5-5",
+      "effort": null,
+      "label": "Opus 5.5"
+    },
+    "inteligente": {
+      "model": "claude-fable-5-2",
+      "effort": null,
+      "label": "Fable 5.2"
+    }
+  },
+  "codex": {
+    "simples": {
+      "model": "gpt-6-luna",
+      "effort": null,
+      "label": "GPT-6 Luna"
+    },
+    "dia": {
+      "model": "gpt-6.1-sol",
+      "effort": null,
+      "label": "GPT-6.1 Sol"
+    },
+    "parrudo": {
+      "model": "gpt-6.1-sol",
+      "effort": "xhigh",
+      "label": "GPT-6.1 Sol (esforço máximo)"
+    },
+    "inteligente": {
+      "model": "gpt-6-astra",
+      "effort": null,
+      "label": "GPT-6 Astra"
+    }
+  },
+  "anthropic": {
+    "simples": {
+      "model": "claude-haiku-5-5",
+      "effort": null,
+      "label": "Haiku 5.5"
+    },
+    "dia": {
+      "model": "claude-sonnet-5-5",
+      "effort": null,
+      "label": "Sonnet 5.5"
+    },
+    "parrudo": {
+      "model": "claude-opus-5-5",
+      "effort": null,
+      "label": "Opus 5.5"
+    },
+    "inteligente": {
+      "model": "claude-fable-5-2",
+      "effort": null,
+      "label": "Fable 5.2"
+    }
+  },
+  "api": {
+    "simples": {
+      "model": "gpt-5.6-luna",
+      "effort": null,
+      "label": "GPT-5.6 Luna"
+    },
+    "dia": {
+      "model": "gpt-5.6-terra",
+      "effort": null,
+      "label": "GPT-5.6 Terra"
+    },
+    "parrudo": {
+      "model": "gpt-5.6-sol",
+      "effort": null,
+      "label": "GPT-5.6 Sol"
+    },
+    "inteligente": {
+      "model": "gpt-5.5-pro",
+      "effort": null,
+      "label": "GPT-5.5 Pro"
+    }
+  },
+  "gemini": {
+    "simples": {
+      "model": "gemini-3.5-flash-lite",
+      "effort": null,
+      "label": "Gemini 3.5 Flash-Lite"
+    },
+    "dia": {
+      "model": "gemini-3.6-flash",
+      "effort": null,
+      "label": "Gemini 3.6 Flash"
+    },
+    "parrudo": {
+      "model": "gemini-3.8-flash",
+      "effort": null,
+      "label": "Gemini 3.8 Flash"
+    },
+    "inteligente": {
+      "model": "gemini-pro-latest",
+      "effort": null,
+      "label": "Gemini Pro (mais novo)"
+    }
+  },
+  "groq": {
+    "simples": {
+      "model": "openai/gpt-oss-20b",
+      "effort": null,
+      "label": "GPT-OSS 20B"
+    },
+    "dia": {
+      "model": "openai/gpt-oss-120b",
+      "effort": null,
+      "label": "GPT-OSS 120B"
+    },
+    "parrudo": {
+      "model": "qwen/qwen3.8-27b",
+      "effort": null,
+      "label": "Qwen 3.8 27B"
+    }
+  },
+  "nvidia": {
+    "simples": {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "effort": null,
+      "label": "Nemotron 3.5 Lightning 30B"
+    },
+    "dia": {
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "effort": null,
+      "label": "Nemotron 3 Super 120B"
+    },
+    "parrudo": {
+      "model": "moonshotai/kimi-k2.6",
+      "effort": null,
+      "label": "Kimi K2.6"
+    },
+    "inteligente": {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "effort": null,
+      "label": "Nemotron 3 Ultra 550B"
+    }
+  },
+  "openrouter": {
+    "simples": {
+      "model": "liquid/lfm-3-1.7b:free",
+      "effort": null,
+      "label": "Liquid LFM 3 1.7B"
+    },
+    "dia": {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "effort": null,
+      "label": "Nemotron 3.5 Lightning"
+    },
+    "parrudo": {
+      "model": "google/gemma-4-31b-it:free",
+      "effort": null,
+      "label": "Gemma 4 31B"
+    },
+    "inteligente": {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "effort": null,
+      "label": "Nemotron 3 Ultra 550B"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+data/
+config/local.json
+__pycache__
+*.key
+.env
+.pytest_cache/

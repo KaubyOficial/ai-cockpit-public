@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Cockpit</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="vendor/github.min.css" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="vendor/github-dark.min.css" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="notice" role="status" aria-live="polite" hidden>
+  <span id="notice-text"></span>
+  <button type="button" id="notice-close" aria-label="Dispensar aviso">x</button>
+</div>
+
+<main id="grid"></main>
+
+<dialog id="settings" aria-labelledby="settings-title">
+  <form method="dialog" id="settings-form">
+    <h2 id="settings-title">Engrenagem</h2>
+    <p class="hint">Grava só <code>config/local.json</code>. A ordem usada pela produção (<code>routes()</code>) não muda.</p>
+    <div class="settings-global">
+      <label>Chats abertos ao mesmo tempo (1 a 20)
+        <input type="number" id="set-max-open" min="1" max="20" step="1">
+      </label>
+    </div>
+    <p class="hint">Fallback: o app tenta o backend do chat e depois estes, de cima para baixo. Backend fora da ordem só roda se for o do chat. Backend pago só entra com a chave "pago" ligada no painel.</p>
+    <table id="settings-table">
+      <thead>
+        <tr>
+          <th scope="col">Backend</th>
+          <th scope="col">Ligado</th>
+          <th scope="col">No fallback</th>
+          <th scope="col">Ordem</th>
+          <th scope="col">Teto tokens/dia</th>
+          <th scope="col">Teto pedidos/dia</th>
+          <th scope="col">Teto saída (tokens)</th>
+        </tr>
+      </thead>
+      <tbody id="settings-body"></tbody>
+    </table>
+    <p class="hint">Campo vazio = sem mudança. Para tirar um teto, edite <code>config/local.json</code>.</p>
+    <p id="settings-error" class="error" role="alert" hidden></p>
+    <div class="dialog-actions">
+      <button type="button" id="settings-save">Salvar</button>
+      <button type="button" id="settings-cancel">Fechar</button>
+    </div>
+  </form>
+</dialog>
+
+<datalist id="recent-dirs"></datalist>
+
+<noscript><p class="error">Esta tela precisa de JavaScript.</p></noscript>
+<script src="vendor/markdown-it.min.js"></script>
+<script src="vendor/purify.min.js"></script>
+<script src="vendor/highlight.min.js"></script>
+<script src="vendor/powershell.min.js"></script>
+<script src="vendor/diff.min.js"></script>
+<script src="tabs.js"></script>
+<script src="commands.js"></script>
+<script src="status.js"></script>
+<script src="usage.js"></script>
+<script src="subagents.js"></script>
+<script src="models.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+{
+  "handoff_max_chars": 30000,
+  "memory": {
+    "enabled": true,
+    "base_url": "http://127.0.0.1:49374",
+    "exe": "%LOCALAPPDATA%\\Programs\\ai-memory\\ai-memory.exe",
+    "workspace": "default",
+    "max_context_chars": 4000,
+    "record_every_n": 4
+  },
+  "order": ["gemini", "nvidia", "groq", "openrouter", "anthropic", "api"],
+  "backends": {
+    "anthropic": {
+      "enabled": true,
+      "paid": true,
+      "kind": "http",
+      "tools": true,
+      "model": "claude-sonnet-5-5",
+      "key_file": "~/.secrets/anthropic-fallback.key"
+    },
+    "api": {
+      "enabled": true,
+      "paid": true,
+      "kind": "http",
+      "tools": true,
+      "model": "gpt-5.6-terra",
+      "key_file": "~/.secrets/openai-fallback.key"
+    },
+    "gemini": {
+      "enabled": true,
+      "paid": false,
+      "kind": "http",
+      "tools": true,
+      "model": "gemini-3.6-flash",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "key_file": "~/.secrets/gemini.key",
+      "daily_requests": 20,
+      "daily_tokens": 200000,
+      "max_output_tokens": 8192
+    },
+    "groq": {
+      "enabled": true,
+      "paid": false,
+      "kind": "http",
+      "tools": true,
+      "model": "openai/gpt-oss-120b",
+      "base_url": "https://api.groq.com/openai/v1",
+      "key_file": "~/.secrets/groq.key",
+      "daily_requests": 1000,
+      "daily_tokens": 200000,
+      "max_request_tokens": 8000,
+      "max_output_tokens": 4096
+    },
+    "openrouter": {
+      "enabled": true,
+      "paid": false,
+      "kind": "http",
+      "tools": false,
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "base_url": "https://openrouter.ai/api/v1",
+      "key_file": "~/.secrets/openrouter.key",
+      "daily_requests": 50
+    },
+    "claude_code": {
+      "enabled": true,
+      "paid": false,
+      "kind": "cli",
+      "model": "sonnet",
+      "timeout_seconds": 900
+    },
+    "codex": {
+      "enabled": true,
+      "paid": false,
+      "kind": "cli",
+      "model": "gpt-5.6-terra",
+      "timeout_seconds": 900
+    },
+    "claude_code_fcc": {
+      "enabled": true,
+      "paid": false,
+      "kind": "cli",
+      "model": "nvidia_nim/nvidia/nemotron-3-ultra-550b-a55b",
+      "base_url": "http://127.0.0.1:8082",
+      "fcc_key_file": "~/.secrets/nvidia.key",
+      "fcc_key_id": "nvidia",
+      "fcc_key_env": "NVIDIA_NIM_API_KEY",
+      "timeout_seconds": 900
+    },
+    "fcc": {
+      "enabled": true,
+      "paid": false,
+      "kind": "http",
+      "tools": false,
+      "model": "nvidia_nim/nvidia/nemotron-3-ultra-550b-a55b",
+      "base_url": "http://127.0.0.1:8082/v1",
+      "max_output_tokens": 4096,
+      "timeout_seconds": 600
+    },
+    "nvidia": {
+      "enabled": true,
+      "paid": false,
+      "kind": "http",
+      "tools": false,
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "key_file": "~/.secrets/nvidia.key"
+    }
+  }
+}

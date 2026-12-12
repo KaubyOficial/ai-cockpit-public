@@ -1,0 +1,21 @@
+{
+  "gemini": {
+    "enabled": true,
+    "key_file": "~/.secrets/gemini.key",
+    "model": "gemini-3.6-flash",
+    "openai_levels": ["gpt-5.6-luna", "gpt-5.6-terra"],
+    "daily_requests": 20,
+    "daily_tokens": 200000,
+    "max_output_tokens": 8192
+  },
+  "groq": {
+    "enabled": false,
+    "key_file": "",
+    "model": "openai/gpt-oss-120b",
+    "openai_levels": ["gpt-5.6-luna", "gpt-5.6-terra"],
+    "daily_requests": 1000,
+    "daily_tokens": 200000,
+    "max_output_tokens": 4096,
+    "max_request_tokens": 8000
+  }
+}

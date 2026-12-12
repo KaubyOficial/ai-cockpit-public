@@ -1,0 +1,16 @@
+<!-- Matches the desktop launcher icon (scripts/launchers/icons/ai-cockpit.ico, also scripts/ai-cockpit.ico
+     in this repo). House style: rounded square, diagonal gradient, white mark. Mark = three panes
+     side by side (the 3 chats). Keep in sync with the 'panes' mark in make-icons.ps1. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#g)"/>
+  <g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round">
+    <rect x="6" y="8.5" width="20" height="15" rx="2.4"/>
+    <path d="M12.667 8.5V23.5M19.333 8.5V23.5"/>
+  </g>
+</svg>
